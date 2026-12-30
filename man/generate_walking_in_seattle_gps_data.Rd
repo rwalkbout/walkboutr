@@ -4,7 +4,11 @@
 \alias{generate_walking_in_seattle_gps_data}
 \title{Generate GPS data for a walking activity in Seattle, WA}
 \usage{
-generate_walking_in_seattle_gps_data(start_lat, start_long, start_time)
+generate_walking_in_seattle_gps_data(
+  start_lat = 47.6062,
+  start_long = -122.3321,
+  start_time = "2012-04-07 00:00:30"
+)
 }
 \arguments{
 \item{start_lat}{The starting latitude of the walk.}
